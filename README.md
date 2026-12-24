@@ -1,0 +1,30 @@
+# Mulala landing page
+
+The "coming soon" page for Mulala, a Portuguese-language joke app for Mozambique and Angola.
+
+It is one HTML file with no build step and no outside requests. The fonts, stickers and icons are in this repository.
+
+## See it on your computer
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Put it online with GitHub Pages
+
+Go to Settings → Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
+
+If the page gets another address, change `og:image` near the top of `index.html`. WhatsApp and Facebook need the full address to show the preview picture.
+
+## What to edit
+
+| What | Where |
+| --- | --- |
+| Jokes in the mouth | `PIADAS`, near the end of `index.html`. `l` holds the lines, with the punchline last. `a` is the text offered for a sticker. |
+| Sticker colours | `CORES`, just below the jokes |
+| Instagram links | Search for `instagram.com` in `index.html` (three places) |
+| Preview picture | `og.png`, 1200 × 630 pixels |
+
+DM Sans is used under the SIL Open Font License, in `fonts/OFL.txt`.
