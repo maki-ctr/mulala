@@ -34,6 +34,17 @@ button:active,.cta:active{transform:translate(3px,3px)}
 @media (max-width:760px){.botoes>*{flex:1 1 auto!important;justify-content:center}.semana{font-size:11px!important;gap:5px!important}.barra{font-size:15px!important}.boca{width:min(100%,330px)!important}.piada{margin-left:0!important}}
 .carimbo{margin-bottom: -4px; padding: 5px 14px 7px; color: #100f0d; border: 3px solid #100f0d; box-shadow: 5px 5px 0 #100f0d; font-family: Mulala, 'DM Sans', sans-serif; font-weight: 800; font-size: clamp(17px, 2.3vw, 38px); line-height: 1.1; white-space: nowrap}
 .colado{position: absolute; display: flex; flex-direction: column; align-items: center; filter: drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); pointer-events: none}
+.despique{list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-start}
+.carta{position: relative; width: min(88%, 480px); padding: 18px 24px 22px; background: #fff6df; border: 4px solid #100f0d; border-radius: 4px; box-shadow: 8px 8px 0 #100f0d; rotate: -1.6deg}
+.carta.outra{align-self: flex-end; margin-top: -10px; background: #fff; rotate: 1.4deg}
+.carta.outra~.outra{align-self: flex-start; margin-top: 26px; rotate: -1.2deg}
+.despique b{display: block; font-weight: 800; font-size: 17px}
+.despique p{margin: 4px 0 0; text-wrap: pretty}
+.carta p{font-family: Mulala, 'DM Sans', sans-serif; font-weight: 800; font-size: clamp(21px, 1.9vw, 26px); line-height: 1.26; letter-spacing: -.01em}
+.carta i{position: absolute; right: 16px; top: -17px; padding: 4px 12px; background: #ffdc47; border: 3px solid #100f0d; font-style: normal; font-weight: 800; font-size: 16px; line-height: 1.3; rotate: 2deg}
+.linha{margin: 34px 0 0 clamp(18px, 6%, 40px); padding: 2px 0 2px 18px; border-left: 7px solid #100f0d; font-size: clamp(19px, 1.6vw, 22px); font-weight: 500}
+.despique [hidden]{display: none}
+@media (min-width:1000px){.depois{order: 2}}
 #prova .carimbo{margin-bottom: -6px; padding: 10px 24px 12px; border: 4px solid #100f0d; box-shadow: 7px 7px 0 #100f0d; font-size: clamp(32px, 3.4vw, 48px)}
 </style>
 </head>
@@ -78,11 +89,30 @@ button:active,.cta:active{transform:translate(3px,3px)}
 </div>
 </section>
 
+<section id="respostas" style="background: #8de4c8; border-top: 5px solid #100f0d">
+<div style="max-width: 1320px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px 72px; align-items: start">
+<div class="lado depois" style="display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: Mulala, 'DM Sans', sans-serif; font-weight: 800; font-size: clamp(46px, 6vw, 88px); line-height: .94; letter-spacing: -.04em; text-wrap: balance"><span style="white-space: nowrap">Contas uma,</span> vem logo outra.</h2>
+<p style="margin: 0; max-width: 28em; font-size: clamp(19px, 1.6vw, 22px); font-weight: 500; text-wrap: pretty">Comenta numa linha ou responde com outra piada. A melhor resposta da semana fica em destaque, com o teu nome e o de quem começou.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 34px; align-items: flex-start; width: 100%; max-width: 600px">
+<ol class="despique" id="despique" aria-live="polite" style="width: 100%">
+<li class="carta"><b>Lina</b><p>O meu despertador pediu férias. Diz que trabalha sozinho.</p></li>
+<li class="carta outra"><i>Outra piada</i><b>Beto</b><p>O meu já pediu transferência. Diz que na casa do vizinho respeitam o horário.</p></li>
+<li class="linha" hidden><b>Rita</b><p>Diz-lhe que cá em casa há vaga.</p></li>
+<li class="carta outra" hidden><i>Outra piada</i><b>Dino</b><p>O meu foi promovido. Agora também manda na hora de deitar.</p></li>
+</ol>
+<button type="button" id="replicar" style="min-height: 56px; padding: 12px 24px; background: #100f0d; color: #fff6df; border: 0; border-radius: 4px; font-weight: 800; font-size: 19px">Ver outra resposta</button>
+<a class="cta" id="responde" hidden href="https://www.instagram.com/mulala.app/" style="min-height: 56px; padding: 14px 24px; background: #100f0d; color: #fff6df; border-radius: 4px; font-weight: 800; font-size: 19px; text-decoration: none">Manda a tua no Instagram</a>
+</div>
+</div>
+</section>
+
 <section style="background: #c2abff; border-top: 5px solid #100f0d">
 <div style="max-width: 1320px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) clamp(16px, 4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px 72px; align-items: start">
 <div class="lado" style="display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: Mulala, 'DM Sans', sans-serif; font-weight: 800; font-size: clamp(46px, 6vw, 88px); line-height: .94; letter-spacing: -.04em; text-wrap: balance">O grupo da família que se prepare.</h2>
-<p style="margin: 0; max-width: 28em; font-size: clamp(19px, 1.6vw, 22px); font-weight: 500; text-wrap: pretty">Cada piada tem a sua imagem e o seu link. Tu mandas uma, a família trata do resto.</p>
+<p style="margin: 0; max-width: 28em; font-size: clamp(19px, 1.6vw, 22px); font-weight: 500; text-wrap: pretty">Cada piada tem a sua imagem e o seu link. Também podes mandar só o convite e deixar a família curiosa.</p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 14px; max-width: 600px; width: 100%; justify-self: end">
 <div style="align-self: flex-end; width: min(86%, 400px); padding: 22px 20px 18px; background: #ff6512; border: 4px solid #100f0d; border-radius: 18px 18px 4px 18px">
@@ -94,11 +124,12 @@ button:active,.cta:active{transform:translate(3px,3px)}
 <div id="resposta" aria-live="polite" style="align-self: flex-end; min-height: 176px; display: flex; align-items: flex-end">
 <p style="margin: 0; padding: 14px 20px; border: 3px dashed #100f0d; border-radius: 18px 18px 4px 18px; font-weight: 700">Agora respondes tu</p>
 </div>
-<div role="group" aria-label="Responder com um autocolante" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 12px; background: #100f0d; border-radius: 18px">
+<div role="group" aria-label="Responder com um autocolante" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; padding: 12px; background: #100f0d; border-radius: 18px">
 <button type="button" aria-label="Futseke" data-responder="stickers/Futseke.webp" style="padding: 4px; border: 0; border-radius: 10px; background: #fff6df"><img loading="lazy" src="stickers/Futseke.webp" alt="" style="display: block; width: 100%; height: auto"></button>
 <button type="button" aria-label="Outras coisas" data-responder="stickers/Outras-coisas.webp" style="padding: 4px; border: 0; border-radius: 10px; background: #fff6df"><img loading="lazy" src="stickers/Outras-coisas.webp" alt="" style="display: block; width: 100%; height: auto"></button>
 <button type="button" aria-label="Relaxaranhana bai" data-responder="stickers/Relaxaranhana-bai.webp" style="padding: 4px; border: 0; border-radius: 10px; background: #fff6df"><img loading="lazy" src="stickers/Relaxaranhana-bai.webp" alt="" style="display: block; width: 100%; height: auto"></button>
 <button type="button" aria-label="Tou a rir mas é sério" data-responder="stickers/Tou-a-rir.webp" style="padding: 4px; border: 0; border-radius: 10px; background: #fff6df"><img loading="lazy" src="stickers/Tou-a-rir.webp" alt="" style="display: block; width: 100%; height: auto"></button>
+<button type="button" aria-label="Massinguita" data-responder="stickers/Massinguita.webp" style="padding: 4px; border: 0; border-radius: 10px; background: #fff6df"><img loading="lazy" src="stickers/Massinguita.webp" alt="" style="display: block; width: 100%; height: auto"></button>
 </div>
 </div>
 </div>
@@ -231,7 +262,7 @@ function rir() {
   if (parado()) return;
   const f = (x, y, r) => ({ transform: 'scale(' + x + ',' + y + ') rotate(' + r + 'deg)' });
   boca.animate([f(1, 1, 0), f(1.05, .84, -3), f(.98, 1.08, 2), f(1.05, .86, -2), f(.98, 1.07, 3), f(1.03, .9, -2), f(.99, 1.04, 1), f(1, 1, 0)], { duration: 950, easing: 'ease-in-out' });
-  boca.querySelector('[data-som]').animate([{ opacity: 1 }, { opacity: 0 }, { opacity: 1 }, { opacity: 0 }, { opacity: 1 }], { duration: 950, easing: 'steps(1)' });
+  boca.querySelector('[data-som]').animate([1, 0, 1, 0, 1].map(opacity => ({ opacity, easing: 'step-end' })), { duration: 950 });
   document.querySelectorAll('.salta').forEach((el, i) => el.animate(
     [{ transform: 'none' }, { transform: 'translateY(-.13em) rotate(' + (i % 2 ? 4 : -4) + 'deg)' }, { transform: 'translateY(.03em)' }, { transform: 'translateY(-.08em) rotate(' + (i % 2 ? -3 : 3) + 'deg)' }, { transform: 'none' }],
     { duration: 620, delay: i * 70, easing: 'ease-in-out' }));
@@ -274,6 +305,16 @@ document.querySelectorAll('[data-responder]').forEach(b => b.addEventListener('c
   $('resposta').replaceChildren(imagem);
   bater(imagem);
 }));
+// The next answer lands on the pile. After the last one it is the reader's turn.
+$('replicar').addEventListener('click', () => {
+  const resposta = document.querySelector('#despique [hidden]');
+  resposta.hidden = false;
+  bater(resposta);
+  if (document.querySelector('#despique [hidden]')) return;
+  $('replicar').remove();
+  $('responde').hidden = false;
+  $('responde').focus({ preventScroll: true });
+});
 $('usar').addEventListener('click', () => { frase.value = PIADAS[atual].a; cor++; mostrarProva(); });
 frase.addEventListener('input', mostrarProva);
 $('cores').addEventListener('click', () => { cor++; mostrarProva(); });

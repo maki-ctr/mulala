@@ -23,8 +23,9 @@ If the page gets another address, change `og:image` near the top of `index.html`
 | What | Where |
 | --- | --- |
 | Jokes in the mouth | `PIADAS`, near the end of `index.html`. `l` holds the lines, with the punchline last. `a` is the text offered for a sticker. |
+| Answers in "Contas uma, vem logo outra" | The list with `id="despique"`. Each tap shows the next line marked `hidden`. |
 | Sticker colours | `CORES`, just below the jokes |
-| Instagram links | Search for `instagram.com` in `index.html` (three places) |
+| Instagram links | Search for `instagram.com` in `index.html` (four places) |
 | Preview picture | `og.png`, 1200 × 630 pixels |
 
 DM Sans is used under the SIL Open Font License, in `fonts/OFL.txt`.
