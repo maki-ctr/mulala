@@ -16,7 +16,7 @@ Then open http://localhost:8000.
 
 Go to Settings → Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
 
-If the page gets another address, change `og:image` near the top of `index.html`. WhatsApp and Facebook need the full address to show the preview picture.
+The page lives at https://mulala.cc. The `CNAME` file tells GitHub so. If the address ever changes, update `og:url`, `canonical` and `og:image` near the top of `index.html` too. WhatsApp and Facebook need the full address to show the preview picture.
 
 ## What to edit
 
