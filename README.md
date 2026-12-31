@@ -27,5 +27,6 @@ The page lives at https://mulala.cc. The `CNAME` file tells GitHub so. If the ad
 | Sticker colours | `CORES`, just below the jokes |
 | Instagram links | Search for `instagram.com` in `index.html` (four places) |
 | Preview picture | `og.png`, 1200 × 630 pixels |
+| Privacy, rules and account deletion | `privacidade.html`, `regras.html`, `apagar-conta.html`. Google Play links to them, so keep the names. Change the date at the top when the text changes. |
 
 DM Sans is used under the SIL Open Font License, in `fonts/OFL.txt`.
