@@ -2,7 +2,7 @@
 
 The "coming soon" page for Mulala, a Portuguese-language joke app for Mozambique and Angola.
 
-It is one HTML file with no build step and no outside requests. The fonts, stickers and icons are in this repository.
+Plain HTML files with no build step. The fonts, stickers and icons are in this repository. Only the form in `grupo.html` talks to another server, the Mulala app's own.
 
 ## See it on your computer
 
@@ -26,6 +26,7 @@ The page lives at https://mulala.cc. The `CNAME` file tells GitHub so. If the ad
 | Answers in "Contas uma, vem logo outra" | The list with `id="despique"`. Each tap shows the next line marked `hidden`. |
 | Sticker colours | `CORES`, just below the jokes |
 | Instagram links | Search for `instagram.com` in `index.html` (four places) |
+| Exclusive group | `grupo.html`, with its own preview picture `og-grupo.png`. The form sends name and email to the app's server, `https://app.mulala.cc/grupo`. Only this website may send it. |
 | Preview picture | `og.png`, 1200 × 630 pixels |
 | Privacy, rules and account deletion | `privacidade.html`, `regras.html`, `apagar-conta.html`. Google Play links to them, so keep the names. Change the date at the top when the text changes. |
 

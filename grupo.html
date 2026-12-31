@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo exclusivo · Mulala</title>
+<meta name="description" content="Só o grupo exclusivo tem acesso à nova app do Mulala. Pede a tua entrada.">
+<meta name="theme-color" content="#ff6512">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Mulala">
+<meta property="og:title" content="Precisamos do teu riso">
+<meta property="og:description" content="Só o grupo exclusivo tem acesso à nova app do Mulala. Pede a tua entrada.">
+<meta property="og:url" content="https://mulala.cc/grupo">
+<link rel="canonical" href="https://mulala.cc/grupo">
+<meta property="og:image" content="https://mulala.cc/og-grupo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/dm-sans-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:Mulala;src:url(fonts/dm-sans-extrabold.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--laranja:#ff6512;--tinta:#100f0d;--papel:#fff6df;--sol:#ffdc47;--lilas:#c2abff;--menta:#8de4c8}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--laranja);color:var(--tinta);font:19px/1.5 "DM Sans",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--tinta);outline-offset:4px}
+.forte{font-family:Mulala,"DM Sans",sans-serif;font-weight:800}
+.folha{max-width:1240px;margin:0 auto;padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+header svg{display:block;width:clamp(118px,12vw,158px);height:auto}
+.selo{margin:0;padding:9px 16px;background:var(--papel);border:3px solid;box-shadow:4px 4px 0 var(--tinta);rotate:-3deg;font-size:17px;line-height:1.2;white-space:nowrap}
+.entrada{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:24px clamp(32px,5vw,80px);align-items:center;padding-top:88px;padding-bottom:104px}
+h1{margin:0;font-size:clamp(50px,7.1vw,102px);line-height:.92;letter-spacing:-.05em}
+h1 span{display:block;width:max-content;white-space:nowrap}
+h1 .faixa{margin:.1em 0 0 -.04em;padding:.06em .2em .16em;background:var(--tinta);color:var(--papel);rotate:-2deg}
+.recado{margin:34px 0 0;max-width:25em;font-size:clamp(20px,1.75vw,24px);line-height:1.42;font-weight:500;text-wrap:pretty}
+.cartao{position:relative;scroll-margin-top:130px;padding:clamp(24px,3vw,38px) clamp(20px,3vw,38px) clamp(26px,3vw,38px);background:var(--papel);border:5px solid;box-shadow:12px 12px 0 var(--tinta)}
+.boca{position:absolute;right:26px;top:-120px;width:144px;height:auto;rotate:8deg;transform-origin:50% 90%}
+h2{margin:0;font-size:clamp(30px,3vw,40px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.campo{display:block;margin-top:22px}
+.campo b,.campo small{display:block}
+.campo small{margin-top:2px;font-size:16px;line-height:1.4}
+.campo input{display:block;width:100%;min-height:58px;margin-top:8px;padding:10px 16px;background:#fff;border:4px solid var(--tinta);border-radius:4px;font-size:20px;font-weight:600}
+.marca{display:flex;align-items:center;gap:16px;min-height:60px;margin-top:8px;font-size:clamp(18px,1.6vw,21px);line-height:1.25;font-weight:700;cursor:pointer}
+.campo+.marca{margin-top:24px}
+.marca input{flex:none;appearance:none;-webkit-appearance:none;width:46px;height:46px;margin:0;background:#fff;border:5px solid var(--tinta);border-radius:12px;box-shadow:4px 4px 0 var(--tinta);cursor:pointer}
+.marca input:checked{background:var(--cor) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 58'%3E%3Cpath d='M11 30L22 42L46 15' fill='none' stroke='%23100f0d' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+[aria-invalid=true]{border-color:#b3100b!important}
+.falha{margin:8px 0 0;padding:9px 14px;background:#b3100b;color:#fff;font-size:17px;line-height:1.35;font-weight:700}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:14px 26px;background:var(--tinta);color:var(--papel);border:0;border-radius:4px;font-size:clamp(19px,1.7vw,22px);line-height:1.2;text-align:center;text-decoration:none;cursor:pointer}
+.botao:active{translate:3px 3px}
+.botao.claro{background:var(--sol);color:var(--tinta);border:4px solid}
+form .botao{width:100%;margin-top:22px}
+form .botao[aria-disabled=true]{opacity:.62;cursor:progress}
+.letra{margin:16px 0 0;font-size:16px;line-height:1.45}
+.mel{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.feito h2{font-size:clamp(38px,4.4vw,58px);line-height:.98;overflow-wrap:anywhere}
+.feito p{margin:18px 0 0;text-wrap:pretty;overflow-wrap:anywhere}
+.fila{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.fila>*{flex:1 1 200px}
+#pedido,#problema{display:none}
+#pedido:target,#problema:target{display:block}
+#pedido:target~form,#pedido:target~.feito{display:none}
+#problema{margin:0 0 20px}
+.passos{background:var(--lilas);border-top:5px solid}
+.passos .folha{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.passos h2{font-size:clamp(42px,5.4vw,76px);line-height:.96;letter-spacing:-.045em}
+ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3.4vw,52px);margin:44px 0 0;padding:0;list-style:none;counter-reset:passo}
+li{counter-increment:passo}
+li::before{content:counter(passo);display:grid;place-items:center;width:64px;height:64px;background:var(--papel);border:4px solid;box-shadow:5px 5px 0 var(--tinta);rotate:-3deg;font:800 34px/1 Mulala,"DM Sans",sans-serif}
+li:nth-child(2)::before{rotate:2deg}
+li b{display:block;margin-top:22px;font-size:25px;line-height:1.2;letter-spacing:-.01em}
+li p{margin:6px 0 0;text-wrap:pretty}
+.iphone{margin:52px 0 0;font-weight:600}
+footer{display:flex;flex-wrap:wrap;gap:4px 28px;padding-top:26px;padding-bottom:34px;font-size:17px;font-weight:600}
+footer a{padding:6px 0}
+@media (max-width:900px){
+ .entrada{grid-template-columns:minmax(0,1fr);gap:30px;padding-top:14px;padding-bottom:72px}
+ h1{font-size:clamp(46px,14.6vw,112px)}
+ .recado{margin-top:24px}
+ .cartao{margin-top:70px;padding-top:34px;box-shadow:9px 9px 0 var(--tinta);margin-right:9px}
+ .boca{top:-104px;right:14px;width:128px}
+ ol{grid-template-columns:minmax(0,1fr);gap:30px}
+ li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 20px}
+ li::before{grid-row:1/3}
+ li b{margin-top:2px}
+ li p{grid-column:2}
+}
+@media (max-width:359px){.selo{padding:8px 10px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="folha">
+<a href="./" aria-label="Mulala, página inicial"><svg aria-hidden="true" viewBox="0 0 270 80" fill="none" stroke="#100f0d" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(7 0)"><path d="M9 65V16L31 40L53 16V65M73 33V50A15 15 0 0 0 103 50V33M123 13V65M174 33V65M194 13V65M245 33V65"></path><circle cx="158" cy="49" r="16"></circle><circle cx="229" cy="49" r="16"></circle></g></svg></a>
+<p class="selo forte">Grupo exclusivo</p>
+</header>
+<main>
+<section class="folha entrada">
+<div>
+<h1 class="forte"><span>Precisamos</span> <span class="faixa">do teu riso</span></h1>
+<p class="recado">A nova app do Mulala ainda está fechada e só o grupo exclusivo tem acesso. Lês primeiro, publicas primeiro e dizes-nos o que falta.</p>
+</div>
+<div class="cartao">
+<svg class="boca" aria-hidden="true" viewBox="130 110 980 1060" fill="#100f0d"><path d="M748 334L817 159C832 121 859 121 897 140C928 155 929 175 911 200L796 359C777 385 735 371 748 334ZM854 376L1002 250C1030 228 1053 247 1068 276C1092 320 1086 334 1047 351L891 420C848 441 829 398 854 376Z"></path><path fill-rule="evenodd" d="M273 921C139 746 136 544 219 407C254 346 301 325 360 357C570 480 725 516 947 490C1066 473 1108 561 1062 680C1006 829 865 1004 657 1058C525 1241 212 1160 273 921ZM301.8 431.5Q308.5 422.3 322.7 428.8Q394.2 469.3 462.2 498Q442.3 556.7 413.5 621.8C404.2 642.1 390.5 649.6 356 636.8C274.8 604.6 233.3 531 301.8 431.5ZM479.5 505.4Q577.8 542 674.3 552.6L652.7 678.4C647.6 706.6 637 716 590.8 713.6C544.7 711.2 472 690.8 445.4 674.7Q421.9 660.5 430 635.2ZM694.4 554.9Q777.7 562 874.5 554.6L870.7 676.8C870.5 698.9 862.8 707.1 839 713C819.2 718.7 786.3 721.8 756.3 722.9L741.4 699.4L718.2 721.2Q705.2 720.6 695.1 718Q667.9 712.9 673.8 682.7ZM950.2 545Q987.7 529.7 996.4 578.4C1004.8 619.1 986.3 662.8 942.2 688.3ZM531 846C473 806 362 819 316 901C255 1012 349 1142 495 1122C614 1106 621 1004 745 925C717 834 537 809 460 973Q462 903 531 846Z"></path></svg>
+<div class="feito" id="pedido"><h2 class="forte">Pedido feito!</h2><p>Quando o teu acesso estiver pronto, escrevemos para o <span style="white-space:nowrap">e-mail</span> que nos deste. Espreita também o spam.</p><div class="fila"><a class="botao forte" href="https://www.instagram.com/mulala.app/">Seguir no Instagram</a></div></div>
+<p class="falha" id="problema">O pedido não seguiu. Confirma os campos e tenta outra vez.</p>
+<form action="https://app.mulala.cc/grupo" method="post" id="ficha">
+<h2 class="forte">Pede o teu acesso</h2>
+<label class="campo"><b>Como te chamas?</b><input name="nome" type="text" required maxlength="40" autocomplete="given-name" autocapitalize="words"></label>
+<label class="campo"><b>O teu e-mail do Google</b><small id="dica">O mesmo que usas na Play Store. O convite vai para lá.</small><input name="email" type="email" inputmode="email" required maxlength="120" autocomplete="email" aria-describedby="dica" placeholder="nome@gmail.com"></label>
+<label class="marca" style="--cor:var(--sol)"><input type="checkbox" name="idade" value="1" required>Tenho 16 anos ou mais</label>
+<label class="marca" style="--cor:var(--lilas)"><input type="checkbox" name="android" value="1" required>Tenho um telemóvel Android</label>
+<label class="marca" style="--cor:var(--menta)"><input type="checkbox" name="dias" value="1" required>Posso testar 14 dias</label>
+<div class="mel" aria-hidden="true"><label>Não preenchas este campo<input name="site" type="text" tabindex="-1" autocomplete="off"></label></div>
+<p class="falha" id="aviso" role="alert" hidden></p>
+<button class="botao forte" type="submit">Quero entrar no grupo</button>
+<p class="letra">O teu nome e <span style="white-space:nowrap">e-mail</span> servem só para te dar acesso. Vê a <a href="privacidade.html#grupo">Privacidade</a>.</p>
+</form>
+<div class="feito" id="festa" hidden tabindex="-1">
+<h2 class="forte" id="saudacao">Pedido feito!</h2>
+<p>Quando o teu acesso estiver pronto, escrevemos para <b id="para"></b>. Espreita também o spam.</p>
+<p>Conheces alguém com Android que ri alto?</p>
+<div class="fila"><a class="botao claro forte" id="chamar" href="https://wa.me/?text=S%C3%B3%20o%20grupo%20exclusivo%20tem%20acesso%20%C3%A0%20nova%20app%20do%20Mulala.%20Pede%20a%20tua%20entrada%3A%20https%3A%2F%2Fmulala.cc%2Fgrupo" target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="botao forte" href="https://www.instagram.com/mulala.app/">Seguir no Instagram</a></div>
+</div>
+</div>
+</section>
+
+<section class="passos">
+<div class="folha">
+<h2 class="forte">Como entras</h2>
+<ol>
+<li><b class="forte">Pedes acesso</b><p>Deixas o nome e o <span style="white-space:nowrap">e-mail</span> da tua conta Google.</p></li>
+<li><b class="forte">Recebes o convite</b><p>Vai por <span style="white-space:nowrap">e-mail</span>, com o link da Play Store e o teu código de entrada.</p></li>
+<li><b class="forte">Entras e ris</b><p>Ficas com a app durante 14 dias e contas-nos o que gostaste e o que falhou.</p></li>
+</ol>
+<p class="iphone">Tens iPhone? Segue o <a href="https://www.instagram.com/mulala.app/">@mulala.app</a>. É lá que avisamos quando houver novidades.</p>
+</div>
+</section>
+</main>
+<footer class="folha"><a href="./">Início</a><a href="privacidade.html">Privacidade</a><a href="regras.html">Regras e termos</a><a href="https://www.instagram.com/mulala.app/">@mulala.app</a><a href="mailto:ux@mulala.cc">ux@mulala.cc</a></footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const ficha = $('ficha'), aviso = $('aviso'), botao = ficha.querySelector('[type=submit]');
+const AVISOS = {
+  nome: 'Escreve o teu nome, sem links.',
+  email: 'Confirma o e-mail. Falta alguma coisa ou há uma letra a mais.',
+  idade: 'O Mulala é para quem tem 16 anos ou mais.',
+  android: 'Por agora a app só funciona em telemóveis Android.',
+  dias: 'O grupo fica com a app durante 14 dias. Marca esse campo se puderes.',
+  pausa: 'Muitos pedidos ao mesmo tempo. Tenta outra vez daqui a um minuto.'
+};
+let ocupado = false;
+
+function falhar(motivo) {
+  const campo = ficha.elements[motivo];
+  aviso.textContent = AVISOS[motivo] || 'O pedido não seguiu. Vê a tua ligação e tenta outra vez.';
+  aviso.hidden = false;
+  if (campo) { campo.setAttribute('aria-invalid', 'true'); campo.focus(); }
+}
+ficha.noValidate = true;
+ficha.addEventListener('input', e => { e.target.removeAttribute('aria-invalid'); aviso.hidden = true; });
+ficha.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (ocupado) return;
+  aviso.hidden = true;
+  const dados = new URLSearchParams(new FormData(ficha));
+  const nome = (dados.get('nome') || '').trim(), email = (dados.get('email') || '').trim();
+  if (!nome) return falhar('nome');
+  if (!email || !ficha.elements.email.validity.valid) return falhar('email');
+  for (const caixa of ['idade', 'android', 'dias']) if (!dados.get(caixa)) return falhar(caixa);
+  ocupado = true;
+  botao.setAttribute('aria-disabled', 'true');
+  botao.textContent = 'A enviar…';
+  let motivo = '';
+  try {
+    const espera = new AbortController(), relogio = setTimeout(() => espera.abort(), 25000);
+    const r = await fetch(ficha.action, { method: 'POST', body: dados, headers: { Accept: 'application/json' }, credentials: 'omit', signal: espera.signal });
+    clearTimeout(relogio);
+    if (!r.ok) motivo = (await r.json().catch(() => ({}))).error || 'envio';
+  } catch { motivo = 'envio'; }
+  ocupado = false;
+  botao.removeAttribute('aria-disabled');
+  botao.textContent = 'Quero entrar no grupo';
+  if (motivo) return falhar(motivo);
+  $('saudacao').textContent = 'Pedido feito, ' + nome.split(/\s+/)[0] + '!';
+  $('para').textContent = email;
+  ficha.hidden = true;
+  $('festa').hidden = false;
+  $('festa').focus({ preventScroll: true });
+  $('festa').parentElement.scrollIntoView({ block: 'start' });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('.boca').animate(
+    [0, -5, 4, -4, 5, -2, 0].map((g, i) => ({ transform: 'scale(' + (i % 2 ? '1.08,.84' : '1,1') + ') rotate(' + g + 'deg)' })), { duration: 950, easing: 'ease-in-out' });
+});
+}
+</script>
+</body>
+</html>
